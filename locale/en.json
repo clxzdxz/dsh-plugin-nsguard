@@ -1,0 +1,4 @@
+{
+  "title": "Registry Namespace Guard",
+  "description": "Reverts shell namespace entries (This PC / Desktop / Network / Control Panel) an installer adds without consent; quarantines before deleting."
+}

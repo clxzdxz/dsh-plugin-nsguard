@@ -1,0 +1,4 @@
+# Host-only bundle: registers the nsguard_* tools, no client half.
+- insert:
+    - id: dsh-plugin-nsguard
+      name: 'dsh-plugin-nsguard'
